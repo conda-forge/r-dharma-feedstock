@@ -3,7 +3,7 @@
 
 package:
   name: r-dharma
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: db4463dfa37f1e65ec31f6be5ab8d18ff86e3f2d14c94dcfa5c2ab83b4e0f7c4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
